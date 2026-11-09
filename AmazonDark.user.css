@@ -3,7 +3,7 @@
 @namespace      https://github.com/Brandan/UserStyles/raw/main/AmazonDark.user.css
 @author         Brandan E. Lloyd
 @description    `Modifications to Amazon's style to enable a dark mode`
-@version        20260126
+@version        20261108
 @license        GPL
 ==/UserStyle== */
 
@@ -71,6 +71,16 @@
     select, 
     .displayAddressDiv .displayAddressUL li {
         color: var(--text-color) !important;   
+    }
+  
+    .addNarrationDisplay span.a-color-price
+    {
+        padding: 0.5em !important;
+        border: solid 1px !important;
+        border-radius: 5px !important;
+        background-color: #ccc !important;
+        font-weight: bold !important;
+        color: #000 !important;
     }
 
     .a-color-secondary {
